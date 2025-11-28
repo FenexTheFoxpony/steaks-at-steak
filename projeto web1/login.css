@@ -1,0 +1,40 @@
+ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    background-color: #271d1d;
+    display: flex;
+    position: fixed;
+    top: 0;
+    width: 100%;
+  }
+
+  ul li p {
+    display: block;
+    color: #c02600;
+    padding: 14px 16px;
+    text-decoration: none;
+
+  }
+  
+  ul li a {
+    display: block;
+    color: white;
+    padding: 14px 16px;
+    text-decoration: none;
+  }
+  
+  ul li a:hover {
+    background-color: #5c2e14;
+  }
+
+  ul li a.header {
+    background-color: #750000;
+  }
+
+  .login {
+    padding: 80px;
+    text-align: left;
+    color: #271d1d;
+    font-size: 20px;
+  }
